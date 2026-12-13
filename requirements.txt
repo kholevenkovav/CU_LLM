@@ -1,0 +1,19 @@
+--only-binary=:all:
+onnx==1.20.1
+warcio==1.7.5
+tldextract==5.3.0
+pycld2==0.42
+requests==2.32.5
+huggingface_hub==0.36.2
+pandas==2.2.3
+pyarrow==26.0.1
+numpy==2.3.5
+scipy==1.17.0
+scikit-learn==1.8.0
+joblib==1.5.3
+datasketch==1.7.0
+threadpoolctl==3.6.0
+onnxruntime==1.23.2
+tokenizers==0.21.4
+llama-cpp-python @ https://github.com/abetlen/llama-cpp-python/releases/download/v0.3.38/llama_cpp_python-0.3.38-py3-none-win_amd64.whl#sha256=8c6a06b7128cd9dff06e9c3d918e6a7a7f95b39554a1bec12e84537df9a4bdf4 ; sys_platform == "win32" and platform_machine == "AMD64"
+llama-cpp-python @ https://github.com/abetlen/llama-cpp-python/releases/download/v0.3.38/llama_cpp_python-0.3.38-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl#sha256=9a27213ff2b65614f3a25d87cf1721829588ed475650e84ded16a8dedb033426 ; sys_platform == "linux" and platform_machine == "x86_64"
