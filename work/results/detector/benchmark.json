@@ -1,0 +1,13 @@
+{
+  "n_docs": 3000,
+  "seconds": [
+    119.52170127599948,
+    121.04807464399983
+  ],
+  "max_score_delta": 0.0,
+  "same_pred": true,
+  "within_30_minutes": true,
+  "encoders": [
+    "ru"
+  ]
+}

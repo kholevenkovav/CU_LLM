@@ -1,0 +1,12 @@
+snapshot,path,status,error
+CC-MAIN-2020-50,crawl-data/CC-MAIN-2020-50/segments/1606141171126.6/wet/CC-MAIN-20201124053841-20201124083841-00477.warc.wet.gz,unavailable,503 Server Error: Service Unavailable for url: https://data.commoncrawl.org/crawl-data/CC-MAIN-2020-50/segments/1606141171126.6/wet/CC-MAIN-20201124053841-20201124083841-00477.warc.wet.gz
+CC-MAIN-2020-50,crawl-data/CC-MAIN-2020-50/segments/1606141193221.49/wet/CC-MAIN-20201127131802-20201127161802-00050.warc.wet.gz,unavailable,503 Server Error: Service Unavailable for url: https://data.commoncrawl.org/crawl-data/CC-MAIN-2020-50/segments/1606141193221.49/wet/CC-MAIN-20201127131802-20201127161802-00050.warc.wet.gz
+CC-MAIN-2020-50,crawl-data/CC-MAIN-2020-50/segments/1606141184123.9/wet/CC-MAIN-20201125183823-20201125213823-00207.warc.wet.gz,downloaded,
+CC-MAIN-2021-39,crawl-data/CC-MAIN-2021-39/segments/1631780056297.61/wet/CC-MAIN-20210918032926-20210918062926-00210.warc.wet.gz,downloaded,
+CC-MAIN-2021-39,crawl-data/CC-MAIN-2021-39/segments/1631780057973.90/wet/CC-MAIN-20210926205414-20210926235414-00539.warc.wet.gz,unavailable,503 Server Error: Service Unavailable for url: https://data.commoncrawl.org/crawl-data/CC-MAIN-2021-39/segments/1631780057973.90/wet/CC-MAIN-20210926205414-20210926235414-00539.warc.wet.gz
+CC-MAIN-2021-39,crawl-data/CC-MAIN-2021-39/segments/1631780057687.51/wet/CC-MAIN-20210925142524-20210925172524-00511.warc.wet.gz,downloaded,
+CC-MAIN-2020-50,crawl-data/CC-MAIN-2020-50/segments/1606141195198.31/wet/CC-MAIN-20201128070431-20201128100431-00572.warc.wet.gz,downloaded,
+CC-MAIN-2020-50,crawl-data/CC-MAIN-2020-50/segments/1606141216175.53/wet/CC-MAIN-20201130130840-20201130160840-00417.warc.wet.gz,downloaded,
+CC-MAIN-2021-39,crawl-data/CC-MAIN-2021-39/segments/1631780058552.54/wet/CC-MAIN-20210927211955-20210928001955-00599.warc.wet.gz,unavailable,503 Server Error: Service Unavailable for url: https://data.commoncrawl.org/crawl-data/CC-MAIN-2021-39/segments/1631780058552.54/wet/CC-MAIN-20210927211955-20210928001955-00599.warc.wet.gz
+CC-MAIN-2021-39,crawl-data/CC-MAIN-2021-39/segments/1631780057508.83/wet/CC-MAIN-20210924080328-20210924110328-00683.warc.wet.gz,unavailable,503 Server Error: Service Unavailable for url: https://data.commoncrawl.org/crawl-data/CC-MAIN-2021-39/segments/1631780057508.83/wet/CC-MAIN-20210924080328-20210924110328-00683.warc.wet.gz
+CC-MAIN-2021-39,crawl-data/CC-MAIN-2021-39/segments/1631780058450.44/wet/CC-MAIN-20210927120736-20210927150736-00210.warc.wet.gz,downloaded,
